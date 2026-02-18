@@ -76,7 +76,7 @@ function App() {
             {CAMEL_TYPES.map((camel) => (
               <div
                 key={camel.id}
-                className="transform transition hover:-translate-y-1 active:scale-95"
+                className="transform transition hover:-translate-y-1 active:scale-95 h-full"
               >
                 <CamelCard 
                   camel={camel} 
