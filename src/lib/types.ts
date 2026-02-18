@@ -23,8 +23,14 @@ export interface UserAnswers {
   [key: string]: any;
 }
 
+export interface CamelWorthResult {
+  camel: CamelType;
+  amount: number;
+}
+
 export interface CalculationResult {
-  totalCamels: number;
-  breakdown: string[];
+  humanScore: number;
+  camels: CamelWorthResult[];
   roast: string;
+  breakdown: string[];
 }

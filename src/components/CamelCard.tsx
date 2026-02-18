@@ -14,8 +14,8 @@ export const CamelCard: React.FC<CamelCardProps> = ({ camel, isSelected, onSelec
       onClick={() => onSelect(camel)}
       className={clsx(
         "cursor-pointer p-4 rounded-xl border-2 transition-all duration-300 transform hover:scale-105 h-full flex flex-col",
-        isSelected 
-          ? "border-amber-500 bg-amber-50 dark:bg-amber-900/20 shadow-lg ring-2 ring-amber-300" 
+        isSelected
+          ? "border-amber-500 bg-amber-50 dark:bg-amber-900/20 shadow-lg ring-2 ring-amber-300"
           : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:border-amber-300"
       )}
     >
